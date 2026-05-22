@@ -11,7 +11,78 @@
         Moises
     </menu>
     <main>
-      Santiago
+      <main>
+        <!-- Sección Principal (Hero) -->
+        <section id="inicio" class="hero">
+            <div class="hero-contenido">
+                <h1>Estilo y Tradición para el Hombre Moderno</h1>
+                <p>Cortes clásicos, perfilado de barba y el mejor ambiente. Tu imagen en manos de profesionales.</p>
+                <!-- Botón que lleva directamente a la sección de reservas -->
+                <a href="#reservas" class="btn-principal">Agendar Cita</a>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section id="servicios" class="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="contenedor-servicios">
+                
+                <!-- Tarjeta de Servicio 1 -->
+                <article class="tarjeta-servicio">
+                    <!-- Recuerda agregar imágenes en tu carpeta assets/img -->
+                    <img src="assets/img/corte.jpg" alt="Corte de cabello">
+                    <h3>Corte Clásico</h3>
+                    <p>Corte con tijera o máquina, adaptado a tu estilo personal.</p>
+                </article>
+
+                <!-- Tarjeta de Servicio 2 -->
+                <article class="tarjeta-servicio">
+                    <img src="assets/img/barba.jpg" alt="Arreglo de barba">
+                    <h3>Perfilado de Barba</h3>
+                    <p>Recorte, alineación y ritual de toalla caliente para el cuidado de tu barba.</p>
+                </article>
+
+                <!-- Tarjeta de Servicio 3 -->
+                <article class="tarjeta-servicio">
+                    <img src="assets/img/combo.jpg" alt="Combo completo">
+                    <h3>Combo Premium</h3>
+                    <p>La experiencia completa: corte de cabello profesional y arreglo de barba.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección de Reservas / Contacto -->
+        <section id="reservas" class="reservas">
+            <h2>Reserva tu Espacio</h2>
+            <p>Asegura tu turno de manera rápida. Selecciona tu horario ideal.</p>
+            
+            <!-- Formulario básico para agendar citas -->
+            <form action="#" method="POST" class="formulario-reserva">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+                
+                <div class="grupo-input">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Tu número de contacto" required>
+                </div>
+                
+                <div class="grupo-input">
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="hora">Hora</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+
+                <button type="submit" class="btn-secundario">Confirmar Reserva</button>
+            </form>
+        </section>
+    </main>
     </main>
 
     <div>
